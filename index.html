@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f0e8">
+  <me  <meta name="theme-color" content="#f4f0e8">
   <meta name="description" content="Samuele Marraffa — animazione, illustrazione e 3D. Idee serie, approccio discutibile.">
   <title>Samuele Marraffa — Portfolio (più o meno)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
     <section class="hero section-wrap" id="home">
       <div class="hero-topline">
         <span class="eyebrow">PORTFOLIO PERSONALE · 2026</span>
-        <span class="eyebrow hero-location">ILLUSTRAZIONE / ANIMAZIONE / 3D / CAFFÈ</span>
+        <span class="eyebrow hero-location"> ANIMAZIONE / ILLUSTRAZIONE / 3D </span>
       </div>
       <div class="hero-heading">
         <div class="hero-copy">
@@ -50,41 +50,49 @@
       </div>
 
       
-      <div class="bento-grid">
-        <a class="bento-card bento-feature" href="#motion">
-          <div class="media-window feature-window">
-             <div class="card-meta"><span>01 / MOTION</span><span>↗</span></div>
-            <!-- MEDIA SLOT: sostituisci il percorso qui sotto con la tua immagine -->
-            <img src="images/Prova.gif" alt="Anteprima dei progetti di animazione">
-            <span class="media-hint">QUI CI VA UNA COSA CHE SI MUOVE</span>
-             <div class="card-bottom"><h2>Animazione</h2><span class="card-arrow">↗</span></div>
-          </div>
-         
-        </a>
-        <a class="bento-card" href="#visual">
-          <div class="card-meta"><span>02 / ILLUSTRATION</span><span>↗</span></div>
-          <div class="media-window">
-            <!-- MEDIA SLOT: href = destinazione al click; src = file immagine -->
-            <img src="images/Titolo.png" alt="Anteprima delle illustrazioni">
-            <span class="media-hint">NON ASSUMERMI PER QUESTA ROBA</span>
-          </div>
-          <div class="card-bottom"><h2>Illustrazioni</h2><span class="card-arrow">↗</span></div>
-        </a>
-        <a class="bento-card" href="#visual">
-          <div class="card-meta"><span>03 / 3D & RENDER</span><span>↗</span></div>
-          <div class="media-window">
-            <!-- MEDIA SLOT: sostituisci il percorso con il tuo render -->
-            <img src="images/Rendering.png" alt="Anteprima dei lavori 3D">
-            <span class="media-hint">INSULTO RANDOM A CHI NON USA BLENDER</span>
-          </div>
-          <div class="card-bottom"><h2>3D & Rendering</h2><span class="card-arrow">↗</span></div>
-        </a>
-        <div class="bento-note">
-          <span class="note-star">✳</span>
-          <p>Se esiste una strada corretta per fare le cose, probabilmente prenderò una strada diversa</p>
-          
-        </div>
-      </div>
+   <div class="bento-grid">
+
+  <a class="bento-card card-animazione bento-feature" href="#motion">
+    <img src="images/Prova.gif" alt="Anteprima animazione">
+
+    <div class="bento-overlay">
+      <span class="bento-number">01 / ANIMAZIONI PAZZE E PIENE DI TECNIHE</span>
+      <span class="bento-arrow">↗</span>
+    </div>
+
+    <h2 class="bento-title">Animazione</h2>
+  </a>
+
+    <a class="bento-card card-rendering" href="#visual">
+    <img src="images/Rendering.png" alt="Anteprima rendering 3D">
+
+    <div class="bento-overlay">
+      <span class="bento-number">02 / BLENDER è IL MIO SOFTWARE PREFERITO</span>
+      <span class="bento-arrow">↗</span>
+    </div>
+
+    <h2 class="bento-title">3D & Rendering</h2>
+  </a>
+
+  <a class="bento-card card-illustrazioni" href="#visual">
+    <img src="images/TitoloPreview.png" alt="Anteprima illustrazioni">
+
+    <div class="bento-overlay">
+      <span class="bento-number">03 / FACCIO ANCHE I DISEGNINI</span>
+      <span class="bento-arrow">↗</span>
+      
+    </div>
+
+    <h2 class="bento-title">Illustrazioni</h2>
+  </a>
+
+
+  <div class="bento-note">
+    <span class="note-star">✳</span>
+    <p>Se esiste una strada corretta per fare le cose, probabilmente prenderò una strada diversa.</p>
+  </div>
+
+</div>
       <div class="scroll-hint"><span class="scroll-line"></span> SCENDI CHE TI FACCIO VEDERE I PROGETTI</div>
     </section>
 
@@ -97,52 +105,87 @@
         <article class="project-card">
           <div class="video-frame">
             <!-- VIDEO SLOT 01: cambia il valore di src con il percorso del tuo .mp4 o .webm -->
-            <video controls playsinline preload="metadata" poster="media/video-01-poster.jpg">
+            <video controls playsinline preload="metadata" poster="images/PosterVideo1.png">
               <source src="images/AnimazioneGeometria.mp4" type="video/mp4">
               Il browser non supporta la riproduzione video.
             </video>
            
           </div>
           <div class="project-info"><div><span class="eyebrow">ROTOSCOPIA · 2025</span><h3>Le forme si picchiano</h3></div><span class="project-number"></span></div>
-          <p class="project-description">Prima ho animato su blender e poi ho usato quello che ho prodotto come base da animare in rotoscopia</p>
+        <div class="project-description-row">
+    <p class="project-description">
+        Prima ho animato su Blender e poi ho usato quello che ho prodotto
+        come base da animare in rotoscopia.
+    </p>
+
+    <a href="making-of/animazione-geometria.html" class="making-of-btn">
+        Com'è fatto <span>↗</span>
+    </a>
+</div>
         </article>
         <article class="project-card">
           <div class="video-frame">
             <!-- VIDEO SLOT 02: cambia il valore di src con il percorso del tuo .mp4 o .webm -->
-            <video controls playsinline preload="metadata" poster="media/video-02-poster.jpg">
+            <video controls playsinline preload="metadata" poster="images/PosterVideo2.png">
               <source src="images/RubeGoldberg.mp4" type="video/mp4">
               Il browser non supporta la riproduzione video.
             </video>
            
           </div>
           <div class="project-info"><div><span class="eyebrow">TECNICA MISTA · 2025</span><h3>Rube Goldberg</h3></div><span class="project-number"></span></div>
-          <p class="project-description">Qui elementi 3D dipinti a mano ed elementi 2D convivono nello stesso spazio. </br> Nota per il futuro: Non utilizzare mai più usare la Grease Pencil</p>
+             <div class="project-description-row">
+    <p class="project-description">
+        Qui elementi 3D dipinti a mano ed elementi 2D convivono nello stesso spazio. <strong>Nota per il futuro:</strong> Non utilizzare mai più la Grease Pencil
+    </p>
+
+    <a href="making-of/animazione-geometria.html" class="making-of-btn">
+       Com'è fatto <span>↗</span>
+    </a>
+</div>
         </article>
       </div>
         <div class="project-grid">
         <article class="project-card">
           <div class="video-frame">
             <!-- VIDEO SLOT 01: cambia il valore di src con il percorso del tuo .mp4 o .webm -->
-            <video controls playsinline preload="metadata" poster="media/video-01-poster.jpg">
+            <video controls playsinline preload="metadata" poster="images/PosterVideo4.png">
               <source src="images/Sound Design.mp4" type="video/mp4">
               Il browser non supporta la riproduzione video.
             </video>
             
           </div>
           <div class="project-info"><div><span class="eyebrow">ROTOSCOPIA · 2025</span><h3>Given Up</h3></div><span class="project-number"></span></div>
-          <p class="project-description">Progetto realizzato interamente in Photoshop in rotoscopia sulla base di video imbarazzanti registrati da me. I SUONI LI HO FATTI SEMPRE IO</p>
+          <div class="project-description-row">
+    <p class="project-description">
+       Progetto realizzato interamente in Photoshop in rotoscopia sulla base di video imbarazzanti registrati da me. I SUONI LI HO FATTI SEMPRE IO
+    </p>
+
+    <a href="making-of/animazione-geometria.html" class="making-of-btn">
+       Com'è fatto <span>↗</span>
+    </a>
+</div>
+
         </article>
         <article class="project-card">
           <div class="video-frame">
             <!-- VIDEO SLOT 02: cambia il valore di src con il percorso del tuo .mp4 o .webm -->
-            <video controls playsinline preload="metadata" poster="media/video-02-poster.jpg">
+            <video controls playsinline preload="metadata" poster="images/PosterVideo3.png">
               <source src="images/Ingranaggi.mp4" type="video/mp4">
               Il browser non supporta la riproduzione video.
             </video>
            
           </div>
           <div class="project-info"><div><span class="eyebrow">TECNICA MISTA · 2026</span><h3>Ingranaggi</h3></div><span class="project-number"></span></div>
-          <p class="project-description">Rendering 3D passato successivamente su un software per modificarne le caratteristiche. (è la stessa tecnica usata nei titolo di coda di Spiderman Across The Spiderverse)</p>
+            <div class="project-description-row">
+    <p class="project-description">
+        Rendering 3D passato successivamente su un software per modificarne le caratteristiche. (è la stessa tecnica usata nei titolo di coda di Spiderman Across The Spiderverse
+    </p>
+
+    <a href="making-of/animazione-geometria.html" class="making-of-btn">
+       Com'è fatto <span>↗</span>
+    </a>
+</div>
+        
         </article>
       </div>
     </section>
@@ -194,8 +237,99 @@
 
   <footer class="site-footer section-wrap">
     <a class="brand footer-brand" href="#home"></span><span class="brand-name">SAMUELE<br>MARRAFFA</span></a>
-    <span>© 2026 · FATTO CON CURA, E INTELLIGENZA ARTIFICIALE PERCHé MI SECCAVA FARLO A MANO</span>
+    <span>© 2026 · FATTO IN COLLABORAZIONE CON UN AMICO VIRTUALE CHE PROSCIUGA LE ACQUE CON I SUOI DATACENTER</span>
     <a href="#home" class="back-top">TORNA SU ↑</a>
+ <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Chiudi">&times;</button>
+
+    <button class="lightbox-nav lightbox-prev" aria-label="Immagine precedente">
+        &#10094;
+    </button>
+
+    <div class="lightbox-content">
+        <img src="" alt="Immagine ingrandita" id="lightbox-img">
+        <span class="lightbox-counter" id="lightbox-counter"></span>
+    </div>
+
+    <button class="lightbox-nav lightbox-next" aria-label="Immagine successiva">
+        &#10095;
+    </button>
+</div>
   </footer>
+
+  <script>
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const closeBtn = document.querySelector('.lightbox-close');
+const prevBtn = document.querySelector('.lightbox-prev');
+const nextBtn = document.querySelector('.lightbox-next');
+const counter = document.getElementById('lightbox-counter');
+
+const galleryImages = Array.from(
+    document.querySelectorAll('.gallery-media img')
+);
+
+let currentImageIndex = 0;
+
+// Mostra un'immagine
+function showImage(index) {
+    currentImageIndex = (index + galleryImages.length) % galleryImages.length;
+
+    const img = galleryImages[currentImageIndex];
+
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+
+    counter.textContent =
+        `${currentImageIndex + 1} / ${galleryImages.length}`;
+}
+
+// Apre la lightbox
+galleryImages.forEach((img, index) => {
+    img.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        showImage(index);
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    });
+});
+
+// Immagine successiva
+nextBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    showImage(currentImageIndex + 1);
+});
+
+// Immagine precedente
+prevBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    showImage(currentImageIndex - 1);
+});
+
+// Chiude la lightbox
+function closeLightbox() {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+closeBtn.addEventListener('click', closeLightbox);
+
+lightbox.addEventListener('click', function(e) {
+    if (e.target === lightbox) {
+        closeLightbox();
+    }
+});
+
+// Navigazione da tastiera
+document.addEventListener('keydown', function(e) {
+    if (!lightbox.classList.contains('active')) return;
+
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowRight') showImage(currentImageIndex + 1);
+    if (e.key === 'ArrowLeft') showImage(currentImageIndex - 1);
+});
+</script>
+
 </body>
-</html>
+
